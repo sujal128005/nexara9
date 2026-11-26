@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try Limen · Nexara9</title>
+<meta name="description" content="Request early access to Limen, by Nexara9.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://nexara9.me/try-limen/">
+<meta property="og:title" content="Try Limen: early access for buyers and suppliers">
+<meta property="og:description" content="One click opens a ready-written email to our founders. We reply with your private demo access.">
+<meta property="og:url" content="https://nexara9.me/try-limen/">
+<meta property="og:type" content="website">
+<style>
+  :root { --emerald:#174A40; --emerald-2:#0F352E; --gold:#E2B862; --ink:#13201D; --muted:#5B6B67; --paper:#F7F5EF; --line:#E3DED2; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--paper); color:var(--ink);
+         font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; display:flex; flex-direction:column; }
+  header { background:var(--emerald); color:#fff; padding:40px 20px 56px; }
+  .wrap { max-width:620px; margin:0 auto; }
+  .mark { display:flex; align-items:center; gap:10px; font-weight:600; letter-spacing:.02em; }
+  .mark svg { flex:none; }
+  h1 { font-size:clamp(28px,6vw,38px); line-height:1.15; margin:28px 0 10px; }
+  header p { margin:0; color:#D7E3DF; max-width:520px; }
+  main { flex:1; padding:0 20px 40px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:24px; margin-top:-32px;
+          box-shadow:0 6px 24px rgba(19,32,29,.06); }
+  .steps { margin:0 0 20px; padding:0; list-style:none; counter-reset:s; }
+  .steps li { counter-increment:s; position:relative; padding-left:36px; margin:0 0 12px; }
+  .steps li::before { content:counter(s); position:absolute; left:0; top:0; width:24px; height:24px; border-radius:50%;
+          background:var(--gold); color:var(--emerald-2); font-weight:700; font-size:13px; display:grid; place-items:center; }
+  .btns { display:grid; gap:10px; }
+  .btn { display:block; text-align:center; padding:14px 16px; border-radius:10px; font-weight:600; text-decoration:none; }
+  .btn.primary { background:var(--emerald); color:#fff; }
+  .btn.primary:hover { background:var(--emerald-2); }
+  .btn.ghost { border:1px solid var(--line); color:var(--emerald); background:#fff; }
+  .btn.ghost:hover { border-color:var(--emerald); }
+  .alt { margin-top:22px; padding-top:18px; border-top:1px solid var(--line); font-size:14px; color:var(--muted); }
+  .alt a { color:var(--emerald); font-weight:600; }
+  .copy { margin-top:8px; background:none; border:0; padding:0; font:inherit; color:var(--emerald); text-decoration:underline; cursor:pointer; }
+  footer { text-align:center; font-size:13px; color:var(--muted); padding:20px; }
+  footer a { color:inherit; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="mark">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M7 26V12a9 9 0 0 1 18 0v10" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M4 27h20l4-3" fill="none" stroke="#E2B862" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Limen <span style="opacity:.6;font-weight:400">by Nexara9</span>
+    </div>
+    <h1>Try Limen before anyone else</h1>
+    <p>For businesses that buy or sell to manufacturers. Ask for access and we'll send you a private demo.</p>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="card">
+      <ol class="steps">
+        <li>Click a button below. A ready-written email to our founders opens.</li>
+        <li>Fill in your name, company and what you buy or sell.</li>
+        <li>Press send. We reply with your private demo link, usually within a day.</li>
+      </ol>
+      <div class="btns">
+        <a class="btn primary" id="gmail" href="#" target="_blank" rel="noopener">Write the email in Gmail</a>
+        <a class="btn ghost" id="mailto" href="#">Open in my mail app</a>
+        <a class="btn ghost" id="outlook" href="#" target="_blank" rel="noopener">Write the email in Outlook</a>
+      </div>
+      <div class="alt">
+        Prefer to write it yourself? Email <a id="to-link" href="#">sujal@nexara9.me</a>
+        with a copy to <a id="cc-link" href="#">navya@nexara9.me</a>.<br>
+        <button class="copy" id="copy" type="button">Copy both addresses</button>
+      </div>
+    </div>
+  </div>
+</main>
+<footer><a href="https://nexara9.me/">nexara9.me</a></footer>
+<script>
+(function () {
+  var TO = 'sujal@nexara9.me';
+  var CC = 'navya@nexara9.me';
+  var SUBJECT = 'Limen early access request';
+  var BODY = [
+    'Hi Sujal and Navya,',
+    '',
+    'I would like to try Limen. Please send me the demo link.',
+    '',
+    'My name:',
+    'Company:',
+    'My role:',
+    'We mainly (buy / sell / both):',
+    'What we buy or sell (for example resins, metals, packaging):',
+    'City:',
+    'Phone (optional):',
+    '',
+    'Thanks,'
+  ].join('\r\n');
+  var e = encodeURIComponent;
+  var q = function (o) { return Object.keys(o).map(function (k) { return k + '=' + e(o[k]); }).join('&'); };
+
+  document.getElementById('mailto').href = 'mailto:' + TO + '?' + q({ cc: CC, subject: SUBJECT, body: BODY });
+  document.getElementById('gmail').href = 'https://mail.google.com/mail/?' + q({ view: 'cm', fs: '1', to: TO, cc: CC, su: SUBJECT, body: BODY });
+  document.getElementById('outlook').href = 'https://outlook.office.com/mail/deeplink/compose?' + q({ to: TO, cc: CC, subject: SUBJECT, body: BODY });
+  document.getElementById('to-link').href = 'mailto:' + TO + '?' + q({ cc: CC, subject: SUBJECT });
+  document.getElementById('cc-link').href = 'mailto:' + CC;
+
+  var btn = document.getElementById('copy');
+  btn.addEventListener('click', function () {
+    var text = TO + ', ' + CC;
+    var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy both addresses'; }, 2000); };
+    if (navigator.clipboard) { navigator.clipboard.writeText(text).then(done, function () { prompt('Copy these addresses:', text); }); }
+    else { prompt('Copy these addresses:', text); }
+  });
+})();
+</script>
+</body>
+</html>
