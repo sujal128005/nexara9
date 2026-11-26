@@ -18,8 +18,10 @@
          font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; display:flex; flex-direction:column; }
   header { background:var(--emerald); color:#fff; padding:40px 20px 56px; }
   .wrap { max-width:620px; margin:0 auto; }
-  .mark { display:flex; align-items:center; gap:10px; font-weight:600; letter-spacing:.02em; }
+  .mark { display:flex; align-items:center; gap:8px; }
   .mark svg { flex:none; }
+  .mark .word { font-family:Inter,"Inter var",-apple-system,"Segoe UI",Roboto,sans-serif; font-size:20px; font-weight:750; letter-spacing:-.01em; }
+  .mark .by { opacity:.6; font-weight:400; font-size:15px; }
   h1 { font-size:clamp(28px,6vw,38px); line-height:1.15; margin:28px 0 10px; }
   header p { margin:0; color:#D7E3DF; max-width:520px; }
   main { flex:1; padding:0 20px 40px; }
@@ -46,11 +48,11 @@
 <header>
   <div class="wrap">
     <div class="mark">
-      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
-        <path d="M7 26V12a9 9 0 0 1 18 0v10" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
-        <path d="M4 27h20l4-3" fill="none" stroke="#E2B862" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M6.8 29.6V20.8Q6.8 12 15.6 12H32.4Q41.2 12 41.2 20.8V25.2" fill="none" stroke="#5FBFA3" stroke-width="5.2" stroke-linejoin="round"/>
+        <path d="M4.2 32.8H23.6L21.2 38H4.2z" fill="#E2B862"/>
       </svg>
-      Limen <span style="opacity:.6;font-weight:400">by Nexara9</span>
+      <span class="word">Limen</span> <span class="by">by Nexara9</span>
     </div>
     <h1>Try Limen before anyone else</h1>
     <p>For businesses that buy or sell to manufacturers. Ask for access and we'll send you a private demo.</p>
