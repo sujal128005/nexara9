@@ -1,6 +1,6 @@
 # Khata
 
-**[Live demo](https://khata-avs8.onrender.com/login)** · [Technical write-up](docs/Khata-Tech-Writeup.pdf)
+[Technical write-up](docs/Khata-Tech-Writeup.pdf)
 
 Khata is a real-time co-pilot for inside-sales agents selling a pay-in-3 /
 zero-cost EMI product. It listens to the rep's side of a call, extracts the

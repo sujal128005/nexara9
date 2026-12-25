@@ -419,7 +419,6 @@ export const projects = [
     glyph: 'khata',
     team: ['sujal', 'vaishnavi'],
     repo: 'https://github.com/sujal128005/khata',
-    demo: { href: 'https://khata-avs8.onrender.com/login', label: 'Live demo' },
     widget: 'khata',
     overview: [
       'Khata listens to the sales rep’s side of a call about a pay-in-3 / zero-cost EMI product. It pulls out each factual claim the rep makes (a fee, an interest rate, a document needed) and checks it against a version-controlled source of truth. If a claim is wrong, the rep sees it within about a second, with a corrected sentence they can read out.',
@@ -473,7 +472,6 @@ export const projects = [
     glyph: 'stealth',
     team: ['navya', 'sujal'],
     repo: 'https://github.com/sujal128005/bouncerkya',
-    demo: { href: 'https://bouncerkya.onrender.com', label: 'Live demo' },
     widget: 'stealth',
     overview: [
       'AI agents are starting to shop for people. STEALTH sits between an agent and Razorpay checkout. The agent presents a signed mandate (what the human allowed it to spend, and on what) together with its cart. STEALTH compares the two and decides: allow, ask the human, or decline.',
@@ -525,7 +523,6 @@ export const projects = [
     glyph: 'paypal',
     team: ['sujal'],
     repo: 'https://github.com/sujal128005/paypal-attribute',
-    demo: { href: 'https://paypal-attribute.onrender.com/', label: 'Live demo' },
     widget: 'paypal',
     overview: [
       '“Every AI answer has sources. Now every source gets paid.” PayPal Attribute is an attribution and payout rail for agentic commerce. A shopping agent cites the reviews, guides and videos that shaped its answer; the citations travel inside the PayPal order; when the payment is captured, AI scores how much each source influenced the purchase, risk checks remove fraud, and the commission is split and paid to creators through PayPal Payouts.',
@@ -652,8 +649,7 @@ export const projects = [
     glyph: 'pixelproof',
     team: ['sujal'],
     repo: 'https://github.com/sujal128005/Qwen',
-    demo: { href: 'https://pixelproof-gk2j.onrender.com', label: 'Open PixelProof Studio' },
-    more: [{ href: 'https://sujal128005.github.io/Qwen/', label: 'Findings report' }],
+    demo: { href: 'https://sujal128005.github.io/Qwen/', label: 'Findings report' },
     widget: 'pixelproof',
     overview: [
       'PixelProof generates, validates and scores visual-reasoning tasks from real operational settings: reading industrial gauges, business charts and wiring diagrams, where one misread value leads to a wrong decision.',
@@ -719,7 +715,6 @@ export const projects = [
     glyph: 'arthanetra',
     team: ['sujal'],
     repo: 'https://github.com/sujal128005/ArthaNetra',
-    demo: { href: 'https://arthanetra.onrender.com', label: 'Live demo' },
     widget: 'arthanetra',
     image: { src: 'arthanetra-home.webp', alt: 'ArthaNetra home page: the loan app says 0.1% a day, it really costs 807% a year' },
     gallery: [

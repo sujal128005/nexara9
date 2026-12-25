@@ -1,4 +1,4 @@
 Contact: mailto:hello@nexara9.me
-Expires: 2027-11-20T00:19:19Z
+Expires: 2027-12-25T06:31:21Z
 Preferred-Languages: en
 Canonical: https://nexara9.me/.well-known/security.txt

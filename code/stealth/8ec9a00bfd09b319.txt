@@ -5,8 +5,6 @@
 Built for the Razorpay AI Buildathon by
 [Made Navya](https://linkedin.com/in/navya-made-7236b633a/).
 
-**🌐 Live demo:** [https://bouncerkya.onrender.com](https://bouncerkya.onrender.com) *(free Render instance: the first visit after a quiet spell can take up to a minute to wake up)*
-
 STEALTH sits between an AI shopping agent and Razorpay checkout. An agent
 presents a signed *mandate* (its spending authorization) together with the cart
 it wants to buy. STEALTH diffs the two and decides whether the purchase matches
