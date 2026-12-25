@@ -576,7 +576,6 @@ export const projects = [
     glyph: 'flexdrop',
     team: ['sujal', 'navya'],
     repo: 'https://github.com/sujal128005/FlexDrop',
-    demo: { href: 'https://flexdrop.onrender.com/app/', label: 'Live demo' },
     image: { src: 'flexdrop-operations-dashboard.webp', alt: 'FlexDrop operations dashboard with a 3D campus world, live routes and KPIs' },
     gallery: [
       { src: 'flexdrop-operations-dashboard.webp', caption: 'Operations dashboard: a live 3D world modelled on IIITDM Kurnool and Kurnool city, with routes, KPIs and a decision log.' },
